@@ -1,0 +1,77 @@
+{
+  "version": "1.0.0",
+  "source": "https://customvoiceagent.com/articles/why-ai-voice-agents-fail-after-the-demo/",
+  "author": "Surya Banthia (Surya Genix AI)",
+  "gates": [
+    {
+      "id": "G01",
+      "category": "telephony",
+      "critical": true,
+      "check": "Conditional forwarding tested without creating a transfer-back loop",
+      "passed": false
+    },
+    {
+      "id": "G02",
+      "category": "telephony",
+      "critical": true,
+      "check": "Original caller ID passes through forwarding intact",
+      "passed": false
+    },
+    {
+      "id": "G03",
+      "category": "safety",
+      "critical": true,
+      "check": "Immediate emergency / hazard keywords bypass routine intake and escalate",
+      "passed": false
+    },
+    {
+      "id": "G04",
+      "category": "routing",
+      "critical": true,
+      "check": "Service-area postcode/ZIP gate rejects out-of-coverage bookings before checking slots",
+      "passed": false
+    },
+    {
+      "id": "G05",
+      "category": "lookup",
+      "critical": true,
+      "check": "Returning caller on an alternate number triggers secondary lookup instead of creating duplicate CRM record",
+      "passed": false
+    },
+    {
+      "id": "G06",
+      "category": "lookup",
+      "critical": true,
+      "check": "Local street/landmark lookup asks once on ambiguity and hands off rather than guessing",
+      "passed": false
+    },
+    {
+      "id": "G07",
+      "category": "booking",
+      "critical": true,
+      "check": "Prompt is forbidden from confirming a booking aloud unless backend returns an explicit booking ID",
+      "passed": false
+    },
+    {
+      "id": "G08",
+      "category": "voice-ux",
+      "critical": false,
+      "check": "Agent stops cleanly on mid-sentence interruption and waits patiently during 10-second stalls",
+      "passed": false
+    },
+    {
+      "id": "G09",
+      "category": "fallback",
+      "critical": true,
+      "check": "Unanswered staff transfer falls back to bounded callback capture rather than dead silence",
+      "passed": false
+    },
+    {
+      "id": "G10",
+      "category": "qa",
+      "critical": true,
+      "check": "All 7 stress-test calls audited directly inside target calendar, CRM or dispatch database",
+      "passed": false
+    }
+  ]
+}
