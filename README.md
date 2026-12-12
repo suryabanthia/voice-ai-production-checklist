@@ -49,6 +49,8 @@ python3 evaluate_readiness.py checklist.json
 
 ## Related Production Guides
 
+- [How to Build a Custom AI Voice Agent for Your Business (Production Blueprint)](https://customvoiceagent.com/articles/how-to-build-a-custom-ai-voice-agent-for-your-business/)
+- [Custom AI Voice Agents for Business (Architecture & Builds)](https://customvoiceagent.com/ai-voice-agents/)
 - [Confirmed Actions in a Custom AI Receptionist](https://customvoiceagent.com/articles/custom-ai-receptionist-confirmed-actions/)
 - [After-Hours Call Answering for Service Businesses](https://customvoiceagent.com/articles/after-hours-call-answering-service-businesses/)
 - [How to Add AI Call Answering Without Changing Your Business Phone Number](https://customvoiceagent.com/articles/ai-phone-answering-keep-your-existing-number/)
